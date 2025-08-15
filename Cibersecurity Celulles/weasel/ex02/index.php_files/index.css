@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: 'Menlo', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.app {
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(19deg, #00ddff 0%, #B721FF 100%);
+    background-repeat: no-repeat;
+}
+
+.app-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(10px + 1vmin);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8.5px);
+    -webkit-backdrop-filter: blur(8.5px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+input[type="text"]{
+    font-family: inherit;
+    background: rgba(255, 255, 255, 0.4);
+    outline: none;
+    border: none;
+    border-radius: 6px;
+    height: 3rem;
+    padding-left: 0.5rem;
+    color: black;
+    transition: background 0.5s;
+}
+
+input[type="text"]:focus {
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+}
+
+input[type="submit"] {
+    border: none;
+    height: 2rem;
+    border-radius: 4px;
+    outline: none;
+    background: #6a1cbc;
+    font-family: inherit;
+    letter-spacing: 1px;
+    height: 3rem;
+    color: white;
+    transition: background 0.5s, color 0.5s;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #5455cd;
+}

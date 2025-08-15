@@ -1,0 +1,27 @@
+Image Type: jpeg (JPEG image)
+
+Width: 3000 pixels
+
+Height: 4000 pixels
+
+Camera Brand: Xiaomi
+
+Camera Model: Redmi Note 8T
+
+Exposure Time: 1/518 s
+
+Exposure Program: Auto
+
+Aperture Value: F1.8
+
+ISO Speed Rating: 100
+
+Flash Fired: No, compulsory
+
+Metering Mode: Center weighted average
+
+Focal Length: 4.7 mm
+
+Software: willow-user 9 PKQ1.190616.001 V11.0.9.0.PCUEUXM release-keys
+
+Created On: 2020:06:28 21:47:45

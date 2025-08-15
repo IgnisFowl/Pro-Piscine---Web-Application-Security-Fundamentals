@@ -1,0 +1,1 @@
+https://cyberchef.io/#recipe=From_Hex('Auto')From_Base64('A-Za-z0-9%2B/%3D',true)&input=NGUgNDQgNGEgNDMgNTEgMzAgMzUgMzcgNTkgNmEgNTEgMzEgNGQgMzEgMzggMzIgNGUgNDYgMzggNzggNGUgNTYgMzkgNmEgNGQgNDQgNDIgNzMgNTggMzIgNGEgMzEgNGUgMzEgMzkKNmYgNGQgMzMgNjggNjYgNGQgNTQgNTYgNjYgNTkgN2EgNDEgNzcgNjIgNDQgNGUgNzkgNjYgNTEgM2QgM2Q
